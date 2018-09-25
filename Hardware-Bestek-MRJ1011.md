@@ -21,8 +21,9 @@ The switch can be easily opened by removing the only screw on the back under the
 ![Bestek MRJ1011 removing cover](images/flashing/bestek-mrj1011-cover.jpg)
 ![Bestek MRJ1011 inside](images/flashing/bestek-mrj1011-inside.jpg)
 
-It uses [TYWE2S](https://fccid.io/2ANDL-TYWE2S/User-Manual/Users-Manual-3596121) Wi-Fi module which contains ESP8255 radio chip with 1MB flash. The module inserts into the main board vertically and has  3.3V, Gnd, Rx and Tx pins on one end. The GPIO0 pad on the back side.
+It uses [TYWE2S](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e2s-module.html) Wi-Fi module which contains ESP8255 radio chip with 1MB flash. The module inserts into the main board vertically and has  3.3V, Gnd, Rx and Tx pins on one end. The GPIO0 pad on the back side.
 
+![TYWE2S2](http://images.airtakeapp.com/smart_res/sample_module/TYWE2S2.png)
 ![Bestek MRJ1011 TYWE2S](images/flashing/bestek-mrj1011-tywe2s.jpg)
 ![Bestek MRJ1011 TYWE2S pins](images/flashing/bestek-mrj1011-tywe2s-back.jpg)
 
